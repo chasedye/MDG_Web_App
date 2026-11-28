@@ -44,10 +44,11 @@ export default function SearchBar({ onSearch } : SearchBarProps) {
                     <input className={`${style.searchBox}`} value={searchName} onChange={(e) => setSearchName(e.target.value)} name="searchName" />
                 </div>
                 <div className={`${style.filter}`}>
-                    <DatePickerInput label="From" classNames={{ root: style.pickerRoot, label: style.pickerLabel }} clearable value={startDate} onChange={setStartDate} />
-                    <DatePickerInput label="To" classNames={{ root: style.pickerRoot, label: style.pickerLabel }} clearable value={endDate} onChange={setEndDate} />
+                    <DatePickerInput label="From" classNames={{ root: style.startdatePickerInput, label: style.pickerLabel, wrapper:style.pickerInput }} clearable value={startDate} onChange={setStartDate} />
+                    <DatePickerInput label="To" classNames={{ root: style.enddatePickerInput, label:style.pickerLabel, wrapper:style.pickerInput }} clearable value={endDate} onChange={setEndDate} />
+                    
                 </div>
-                <button type="submit" className={`${style.searchBtn}`} onSubmit={handleSubmit}>Submit</button>
+                <button type="submit" className={`${style.searchBtn}`} onSubmit={handleSubmit}>Search</button>
             </form>
         </section>
     )

@@ -4,7 +4,7 @@ import VideoSearchPage from "./pages/VideoSearchPage/VideoSearchPage";
 import VideoUploadPage from "./pages/VideoUploadPage/VideoUploadPage";
 import '@mantine/core/styles.css'
 import { MantineProvider } from "@mantine/core";
-import './assets/App.css';
+import './components/App.css';
 
 function App() {
 

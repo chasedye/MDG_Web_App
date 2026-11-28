@@ -4,11 +4,13 @@
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(red, green, blue, alpha);
-    padding: 10px;
     box-sizing: border-box;
-    margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
+    margin-bottom: auto;
+    width: 90%;
+    padding: 5px 5px;
+    margin-top: 2rem;
+    margin-left: 3rem;
+    margin-right: 3rem;
 }
 
 .searchBar {
@@ -18,7 +20,6 @@
     grid-template-rows: 1fr;
     min-height: 3.5rem;
     gap: 10px; 
-    width: 100%;
 }
 
 
@@ -28,22 +29,23 @@
     grid-template-columns: 1fr 2fr;
     align-items: center;
     justify-content: start;
-    padding: 10px;
+    width: 100%;
+    gap:1rem;
 }
 
 .searchLabel {
     grid-column-start: 1;
     display: flex;
-    flex: 0 0 auto;
-    justify-content: center;
+    flex: 0;
+    justify-content: end;
     align-items: center;
 }
 
 .searchBox {
     grid-column-start: 2;
-    flex: 0 0 auto;
-    justify-content: center;
-    align-items: center;
+    flex: 1;
+    justify-content: start;
+    align-items: start;
 }
 
 .filter {
@@ -54,47 +56,52 @@
     grid-template-rows: 1fr;
     gap: 5px;
     border: 1px solid rgba(0, 0, 0, 0.15);
+    width: 100%;
     border-radius: 5px;
     padding: 5px;
 }
 
-.startInput {
+.startdatePickerInput {
     grid-column-start: 1;
     display: flex;
-    background-color: blueviolet;
-    height: 50%;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+    min-width: 100%;
 }
 
-.startInput label {
-
-}
-
-.endInput {
+.enddatePickerInput {
     grid-column-start: 2;
     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+    min-width: 100%;
+}
+
+.pickerLabel{
+    display: flex;
+    flex: 0;
+    align-items: center;
+}
+
+.pickerInput { 
+    display: flex;
+    flex:1;
 }
 
 .searchBtn {
     grid-column-start: 3;
     display: flex;
+    flex: 0 0 auto;
     align-items: center;
     justify-content: center;
+    margin-top: 25%;
+    max-height: 50%;
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: 5px;
     background-color: var(--background-off-white);
-    padding: 10px;
-    padding-top: 0px;
-    padding-bottom: 0px;
     box-shadow: 0 2px 6px rgba(red, green, blue, alpha);
-}
-
-.pickerRoot {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.pickerLabel {
-    margin: 0;
-    white-space: nowrap;
 }
