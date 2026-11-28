@@ -4,41 +4,78 @@
     flex-direction: column;
     justify-content: center;
     align-items: start;
-    background-color: var(--mdg-background-off-white);
+    background-color: var(--darkGrey);
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(red, green, blue, alpha);
-    padding: 10px;
+    padding: 3dvb;
     gap: 20px;
-    padding-left: 50px;
 }
 
 .fileUpload {
     display: flex;
     align-items: center;
+    gap: 2em;
+    width: 100%;
 }
 
 .setTitle {
     display: flex;
     align-items: center;
+    gap: .5em;
+    width: 100%;
 }
 
 .setDescription {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    align-items: start;
+    min-height: 10rem;
+    gap: .5em;
 }
 
 .setCategory {
     display: flex;
+    flex-direction: row;
     align-items: center;
+    width: 100%;
+    gap: 1em;
 }
 
 .date {
     display: flex;
     align-items: center;
+    width: 100%;
+    gap: 2em;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    width: 100%;
 }
 
 .uploadBtn {
+    margin-left: auto;
+}
+
+.titleInput {
     display: flex;
-    align-items: center;
+    flex: 1;
+}
+
+.descriptionInput {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.categoryInput {
+    display: flex;
+    flex: 1;
 }

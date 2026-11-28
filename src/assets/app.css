@@ -1,15 +1,3 @@
-html, body, #root {
-  height: 100%;
-  margin: 0;
-} 
-
-:root {
-  --mdg-dark-purple: #601c67;
-  --mdg-light-purple: #884490;
-  --mdg-hover-purple: #925798;
-
-  --background-off-white: #f0f0f0; 
-}
 
 .container {
   display: grid;  
@@ -18,8 +6,15 @@ html, body, #root {
 }
 
 .page{
-    min-height: 0;
+    background-color: var(--background-off-white);
+    min-height: 100vh;
+    padding-bottom: 40px;
     grid-row-start: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
 }
 
 .navbar {

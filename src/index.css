@@ -62,7 +62,17 @@
   box-sizing: border-box;
 }
 
+:root {
+  --mdg-dark-purple: #601c67;
+  --mdg-light-purple: #884490;
+  --mdg-hover-purple: #925798;
+
+  --background-off-white: #f0f0f0; 
+  --darkGrey: #616161;
+}
+
 body {
+  height: 100%;
   margin: 0;
 }
 
@@ -109,3 +119,4 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
