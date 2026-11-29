@@ -1,0 +1,9 @@
+.loadingDisplay {
+    display: flex;
+    flex: 1;
+    width: 80%;
+    height: 80%;
+    align-items: center;
+    justify-content: center;
+}
+
