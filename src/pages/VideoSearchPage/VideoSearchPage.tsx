@@ -1,12 +1,19 @@
-import type {videoProps} from "../../components/VideoObject/VideoObject"
+import type { DefaultVideo } from "../../components/VideoObject/VideoObject"
 import VideoSearchResults from "../../components/VideoSearchResults/VideoSearchResults";
 import SearchBar, { type Query } from "../../components/VideoSearchBar/VideoSearchBar"
 import styles from "./VideoSearchPage.module.css"
-import { useState } from "react";
+import { useImperativeHandle, useState } from "react";
+import type {Ref} from "react";
 
 
-export default function VideoSearchPage() {
-    const [results, setResults] = useState<videoProps[]>([]);
+
+interface SearchPageProps {
+    handleSelect: (selectedVideo: DefaultVideo) => void;
+}
+
+export default function VideoSearchPage({handleSelect}: SearchPageProps) {
+
+    const [results, setResults] = useState<DefaultVideo[]>([]);
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState<string | null>(null);
     
@@ -17,7 +24,7 @@ export default function VideoSearchPage() {
         setLoading(true);
         setError(null);
         let haveData = query ? true : false;
-        let temp: videoProps[] = []
+        let temp: DefaultVideo[] = []
         if (!haveData){
             temp = [
                 {vid_name:"Temp", vid_description:"Temp Desc", upload_date:"November 1 2026"},
@@ -37,7 +44,7 @@ export default function VideoSearchPage() {
     return(
         <section className={`page ${styles.videoSearchPage}`}>
             <SearchBar onSearch={handleQuery} />
-            <VideoSearchResults searchResults={results}/>
+            <VideoSearchResults handleSelect={handleSelect} searchResults={results}/>
         </section>
     );
 }

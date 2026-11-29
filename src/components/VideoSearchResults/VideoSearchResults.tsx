@@ -1,13 +1,14 @@
-import type { videoProps } from "../VideoObject/VideoObject"
+import type { DefaultVideo } from "../VideoObject/VideoObject"
 import VideoObject from "../VideoObject/VideoObject"
 import styles from './VideoSearchResults.module.css'
 
 
 export type VideoResultsProps = {
-    searchResults: videoProps[];
+    searchResults: DefaultVideo[];
+    handleSelect: (selectedVideo: DefaultVideo) => void;
 }
 
-export default function VideoSearchResults({searchResults}: VideoResultsProps){
+export default function VideoSearchResults({searchResults, handleSelect}: VideoResultsProps){
     if (searchResults.length == 0){
         return(
             <section className={`${styles.resultsSection}`}>
@@ -23,7 +24,7 @@ export default function VideoSearchResults({searchResults}: VideoResultsProps){
             < div className={`${styles.results}`}>
                 {searchResults.map(
                     (item, i) => (
-                        <VideoObject key={i} {...item} />
+                        <VideoObject handleSelect={handleSelect} key={i} video={item} />
                     ))}
             </div>
         </section>
