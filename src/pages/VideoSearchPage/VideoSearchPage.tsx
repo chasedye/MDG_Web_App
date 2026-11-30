@@ -27,13 +27,13 @@ export default function VideoSearchPage({handleSelect}: SearchPageProps) {
         let temp: DefaultVideo[] = []
         if (!haveData){
             temp = [
-                {vid_name:"Temp", vid_description:"Temp Desc", upload_date:"November 1 2026"},
+                {vid_name:"title3", vid_description:"Temp Desc", upload_date:"November 1 2026"},
                 {vid_name:"Temp 2", vid_description:"Temp Desc 2", upload_date:"November 11 2026"}
             ]
         } 
         else {
             temp = [
-                {vid_name:"Temp", vid_description:"Temp Desc", upload_date:"November 1 2026"},
+                {vid_name:"title3", vid_description:"Temp Desc", upload_date:"November 1 2026"},
                 {vid_name:"Temp 2", vid_description:"Temp Desc 2", upload_date:"November 11 2026"}
             ]
         }

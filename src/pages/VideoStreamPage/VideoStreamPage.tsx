@@ -1,7 +1,6 @@
-import "./VideoStreamPage.module.css";
+import style from "./VideoStreamPage.module.css";
 import StreamVideo from "../../components/VideoStreamObject/VideoStreamObject"; 
 import type { DefaultVideo } from "../../components/VideoObject/VideoObject";
-
 
 interface VideoStreamPageProps {
   video: DefaultVideo;
@@ -9,12 +8,11 @@ interface VideoStreamPageProps {
 
 function VideoStreamPage({video}: VideoStreamPageProps) {
 
-
   return (
-    <div>
+    <section className={`page ${style.stream}`}>
       <StreamVideo {...video} ></StreamVideo>
 
-    </div>
+    </section>
   );
 }
 
